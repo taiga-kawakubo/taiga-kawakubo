@@ -51,7 +51,7 @@ goal: "基礎を固め、実務で価値を出せるエンジニアになる"
 | Repository | [Certify LMS](https://github.com/taiga-kawakubo/AssignedProject-mockcase-CertifyLMS) |
 | Main Features | 教材閲覧 / 演習・模擬試験 / 学習時間・進捗管理 / 面談予約 / チャット / ユーザー招待・管理 |
 | Development | 認可・受講状態・面談回数・未読件数などの不具合修正 / コーチダッシュボードのクエリ改善 / Googleカレンダー連携 |
-| Planned Integrations | Google Gemini連携 / Stripe連携（追加開発・プルリクエスト予定） |
+| Planned Integrations | Google Gemini連携 / Stripe連携 |
 | Design | 既存のAction・Service・Policyの責務分離に沿った修正 / chunkByIdによるバッチの取りこぼし防止 / OAuth認証とカレンダー操作のService分離 |
 | Testing | PHPUnitによるFeature・Unitテスト / 不具合の回帰テスト / 120件のデータでチャンク境界をまたぐ処理を検証 / 外部APIをモック化した連携・異常系の検証 |
 | Stack | Laravel 10 / PHP / Blade / Tailwind CSS / JavaScript / MySQL / Docker・Laravel Sail / Google Calendar API |
