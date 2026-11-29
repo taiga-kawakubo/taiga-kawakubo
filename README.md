@@ -70,6 +70,20 @@ Google Books APIを使ったISBN検索で書籍登録を支援し、読書計画
 | Quality | Laravel Pint / Route設計書 / ER図 / 画面遷移図 |
 | Stack | Laravel 10 / PHP / Blade / Tailwind CSS / Alpine.js / MySQL / Docker |
 
+### Programming Study AI Agent
+
+自身の学習課題をもとに、独自に設計・作成したCodex用のプログラミング学習支援AI Agentです。<br />
+質問への回答から理解確認、学習記録、復習までをつなぎ、学習者が自分でコードを読み、考え、確認する力を育てることを目指しています。
+
+| Item | Detail |
+| :--- | :--- |
+| Repository | [Programming-study-ai-agent](https://github.com/taiga-kawakubo/Programming-study-ai-agent) |
+| Main Features | 質問分類 / 段階的な説明 / 理解確認 / Learning Case / 学習ログ / 復習・学習傾向の整理 |
+| Development | 学習課題からの要件整理 / 質問分類・回答方針の設計 / 学習記録と振り返りのフロー構築 |
+| Design | 指定されたファイルの確認範囲を制御 / ログ保存前の承認 / Human-in-the-loop / 継続テーマの管理 |
+| Testing | Rubyによる設定値・保存済み分類ラベルの整合性検証 |
+| Stack | Codex / Markdown / Ruby |
+
 ## 🧰 Tech Stack
 
 <details open>
