@@ -169,21 +169,3 @@ Google Books APIを使ったISBN検索で書籍登録を支援し、読書計画
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:2563eb,100:14b8a6&height=110&section=footer" alt="Footer" width="100%" />
-
-## 🤖 Programming Study AI Agent
-
-自身の学習課題をもとに、独自に設計・作成したCodex用のプログラミング学習支援AI Agentです。<br />
-すぐに正解を提示するのではなく、学習者が自分でコードを読み、考え、確認する力を育てることを目的に設計しています。
-
-| Item | Detail |
-| :--- | :--- |
-| Repository | [Programming-study-ai-agent](https://github.com/taiga-kawakubo/Programming-study-ai-agent) |
-| Main Features | 質問分類 / 段階的な説明 / 理解確認 / Learning Case / 学習ログ / 学習傾向の整理 |
-| Design | 確認範囲の制御 / 保存前の承認 / Human-in-the-loop / 継続テーマの管理 |
-| Development | 学習支援の目的・要件の整理 / 質問分類と回答方針の設計 / 学習記録・復習フローの構築 |
-| Stack | Codex / Markdown / Rubyによる設定・分類ラベルの整合性検証 |
-
-質問をfeature・unit・assess・errorに分類し、考え方と確認順序を示したうえで理解確認につなげます。Learning Caseによる日付ごとの記録、学習ログ、継続テーマの管理、学習傾向の整理により、次の学習・復習につなげる構成です。
-
-学習者が指定したファイルの確認範囲や、ログ保存前の承認を動作ルールに組み込み、学習者自身の判断を残すHuman-in-the-loopの設計を重視しています。Rubyは設定と分類ラベルの整合性確認に使用しています。
-
