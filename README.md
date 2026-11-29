@@ -79,6 +79,15 @@ Google Books APIを使ったISBN検索で書籍登録を支援し、読書計画
 | Quality | Laravel Pint / Route設計書 / ER図 / 画面遷移図 |
 | Stack | Laravel 10 / PHP / Blade / Tailwind CSS / Alpine.js / MySQL / Docker |
 
+<table>
+  <tr>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/2837e7f3-52c4-4ca8-aff1-ec6bef774d0b"><img src="https://github.com/user-attachments/assets/2837e7f3-52c4-4ca8-aff1-ec6bef774d0b" alt="BookShelf 書籍一覧・検索" width="100%" /></a><br />書籍一覧・検索</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/a7a1a635-523b-43a2-a80c-8d557f34ab05"><img src="https://github.com/user-attachments/assets/a7a1a635-523b-43a2-a80c-8d557f34ab05" alt="BookShelf 書籍詳細・レビュー" width="100%" /></a><br />書籍詳細・レビュー</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/855ba1d6-c9b3-44ec-a270-766a839b704b"><img src="https://github.com/user-attachments/assets/855ba1d6-c9b3-44ec-a270-766a839b704b" alt="BookShelf 読書計画" width="100%" /></a><br />読書計画</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/91498b4e-36fa-4cb0-82ce-8df8339202ee"><img src="https://github.com/user-attachments/assets/91498b4e-36fa-4cb0-82ce-8df8339202ee" alt="BookShelf マイ読書レポート" width="100%" /></a><br />マイ読書レポート</td>
+  </tr>
+</table>
+
 ### Programming Study AI Agent
 
 自身の学習課題をもとに、独自に設計・作成したCodex用のプログラミング学習支援AI Agentです。<br />
