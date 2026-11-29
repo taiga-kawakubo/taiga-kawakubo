@@ -15,6 +15,8 @@
 
 Laravel / PHPを中心に、認証・認可、REST API、外部API連携、バッチ処理、通知、テストまで含めたWebアプリケーション開発に取り組んでいます。
 
+Certify LMSの模擬案件では、既存アプリケーションの不具合修正・性能改善と、Googleカレンダー連携の追加開発に取り組みました。認可・状態遷移の修正、クエリの改善、バッチ処理の取りこぼし防止、回帰テストの追加を経験しています。
+
 BookShelfでは、書籍・レビュー・お気に入り・読書計画などの機能に加え、Sanctumを使用したAPI認証、Policyによる認可、Schedulerによる通知処理を実装しました。
 
 また、ChatGPTやCodexを開発に活用するだけでなく、質問分類、学習記録、振り返り支援を行うプログラミング学習用AI Agentの設計・改善にも取り組んでいます。
@@ -27,6 +29,7 @@ focus:
   - REST API / Authentication / Authorization / Testing
   - Learning-support AI Agent development
 currently_building:
+  - Certify LMS (mock project)
   - BookShelf
   - Programming Study AI Agent
 goal: "基礎を固め、実務で価値を出せるエンジニアになる"
@@ -35,6 +38,37 @@ goal: "基礎を固め、実務で価値を出せるエンジニアになる"
 - Notionに学習ログを残し、理解したこと・詰まった点・改善点を振り返りながら学習しています。
 - ChatGPT / CodexなどのAIを活用し、より良いコードや設計を考えながら実装しています。
 - 学習者が自分で読み、考え、確認する力を育てられるAI Agentを開発しています。
+
+## 🚀 Featured Projects
+
+### Certify LMS
+
+複数の資格学習に対応し、受講生・コーチ・管理者の3つのロールで学習と支援を進めるWebアプリケーションです。<br />
+**模擬案件**として、提供された既存アプリケーションの不具合修正・性能改善・追加機能開発に取り組みました。
+
+| Item | Detail |
+| :--- | :--- |
+| Repository | [AssignedProject-mockcase-CertifyLMS](https://github.com/taiga-kawakubo/AssignedProject-mockcase-CertifyLMS) |
+| Main Features | 教材閲覧 / 演習・模擬試験 / 学習時間・進捗管理 / 面談予約 / チャット / ユーザー招待・管理 |
+| Development | 認可・受講状態・面談回数・未読件数などの不具合修正 / コーチダッシュボードのクエリ改善 / Googleカレンダー連携 |
+| Design | 既存のAction・Service・Policyの責務分離に沿った修正 / chunkByIdによるバッチの取りこぼし防止 / OAuth認証とカレンダー操作のService分離 |
+| Testing | PHPUnitによるFeature・Unitテスト / 不具合の回帰テスト / 120件のデータでチャンク境界をまたぐ処理を検証 / 外部APIをモック化した連携・異常系の検証 |
+| Stack | Laravel 10 / PHP / Blade / Tailwind CSS / JavaScript / MySQL / Docker・Laravel Sail / Google Calendar API |
+
+### BookShelf
+
+Laravel 10で開発した、書籍レビューと読書習慣を管理するWebアプリケーションです。<br />
+書籍検索・レビュー・お気に入り・読書計画などの利用者向け機能に加え、API認証・認可、通知、日次バッチ、テストまで実装しています。
+
+| Item | Detail |
+| :--- | :--- |
+| Repository | [bookshelf-app](https://github.com/taiga-kawakubo/bookshelf-app) |
+| Main Features | 書籍検索・登録 / レビュー / お気に入り / いいね / 読書計画 / 通知 / ランキング |
+| Backend | Fortify / Sanctum / Policy / REST API / Google Books API / Laravel Scheduler |
+| Design | SanctumによるAPI認証とPolicyによる所有者認可 / FormRequestでの入力検証 / API Resourceによるレスポンス整形 / Schedulerでの通知・期限超過更新 |
+| Testing | PHPUnitによるFeature・Unitテスト / 認証・認可 / 検索・並び替え / バリデーション / APIレスポンス / 通知・日次バッチ |
+| Quality | Laravel Pint / Route設計書 / ER図 / 画面遷移図 |
+| Stack | Laravel 10 / PHP / Blade / Tailwind CSS / Alpine.js / MySQL / Docker |
 
 ## 🧰 Tech Stack
 
@@ -83,33 +117,6 @@ goal: "基礎を固め、実務で価値を出せるエンジニアになる"
 </p>
 </details>
 
-## 🚀 Featured Projects
-
-### BookShelf
-
-Laravel 10で開発した、書籍レビューと読書習慣を管理するWebアプリケーションです。<br />
-書籍検索・レビュー・お気に入り・読書計画などの利用者向け機能に加え、API認証・認可、通知、日次バッチ、テストまで実装しています。
-
-| Item | Detail |
-| :--- | :--- |
-| Repository | [bookshelf-app](https://github.com/taiga-kawakubo/bookshelf-app) |
-| Main Features | 書籍検索・登録 / レビュー / お気に入り / いいね / 読書計画 / 通知 / ランキング |
-| Backend | Fortify / Sanctum / Policy / REST API / Google Books API / Laravel Scheduler |
-| Quality | Feature・Unitテスト / Laravel Pint / Route設計書 / ER図 / 画面遷移図 |
-| Stack | Laravel 10 / PHP / Blade / Tailwind CSS / Alpine.js / MySQL / Docker |
-
-### Programming Study AI Agent
-
-Codex上で動作する、プログラミング学習を支援するAI Agentです。<br />
-すぐに正解を提示するのではなく、学習者が自分でコードを読み、考え、確認する力を育てることを目的に設計しています。
-
-| Item | Detail |
-| :--- | :--- |
-| Repository | [Programming-study-ai-agent](https://github.com/taiga-kawakubo/Programming-study-ai-agent) |
-| Main Features | 質問分類 / 段階的な説明 / 理解確認 / Learning Case / 学習ログ / 学習傾向の整理 |
-| Design | 確認範囲の制御 / 保存前の承認 / Human-in-the-loop / 継続テーマの管理 |
-| Stack | Codex / Markdown / Rubyによる設定・分類ラベルの整合性検証 |
-
 ## 📊 GitHub Activity
 
 <div align="center">
@@ -140,3 +147,16 @@ Codex上で動作する、プログラミング学習を支援するAI Agentで�
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:2563eb,100:14b8a6&height=110&section=footer" alt="Footer" width="100%" />
+
+## 🤖 Programming Study AI Agent
+
+Codex上で動作する、プログラミング学習を支援するAI Agentです。<br />
+すぐに正解を提示するのではなく、学習者が自分でコードを読み、考え、確認する力を育てることを目的に設計しています。
+
+| Item | Detail |
+| :--- | :--- |
+| Repository | [Programming-study-ai-agent](https://github.com/taiga-kawakubo/Programming-study-ai-agent) |
+| Main Features | 質問分類 / 段階的な説明 / 理解確認 / Learning Case / 学習ログ / 学習傾向の整理 |
+| Design | 確認範囲の制御 / 保存前の承認 / Human-in-the-loop / 継続テーマの管理 |
+| Stack | Codex / Markdown / Rubyによる設定・分類ラベルの整合性検証 |
+
