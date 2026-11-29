@@ -15,7 +15,7 @@
 
 Laravel / PHPを中心に、認証・認可、REST API、外部API連携、バッチ処理、通知、テストまで含めたWebアプリケーション開発に取り組んでいます。
 
-資格学習プラットフォーム「Certify LMS」では、既存コードを読み解き、認可・状態遷移の不具合修正、クエリ・バッチ処理の改善、Googleカレンダー連携を実装しました。変更の影響を確認する回帰テストも追加しています。
+資格学習プラットフォーム「Certify LMS」では、既存コードを読み解き、認可・状態遷移の不具合修正、クエリ・バッチ処理の改善、Googleカレンダー連携を実装しました。変更の影響を確認する回帰テストも追加しています。今後はGoogle Gemini・Stripeとの連携を追加し、プルリクエストで提案する予定です。
 
 書籍レビュー・読書管理アプリ「BookShelf」では、書籍検索からレビュー投稿、読書計画、通知までを実装しました。REST APIの認証・所有者認可、入力検証、日次バッチを含め、Webアプリケーションの一連の処理を開発しています。
 
@@ -51,6 +51,7 @@ goal: "基礎を固め、実務で価値を出せるエンジニアになる"
 | Repository | [Certify LMS](https://github.com/taiga-kawakubo/AssignedProject-mockcase-CertifyLMS) |
 | Main Features | 教材閲覧 / 演習・模擬試験 / 学習時間・進捗管理 / 面談予約 / チャット / ユーザー招待・管理 |
 | Development | 認可・受講状態・面談回数・未読件数などの不具合修正 / コーチダッシュボードのクエリ改善 / Googleカレンダー連携 |
+| Planned Integrations | Google Gemini連携 / Stripe連携（追加開発・プルリクエスト予定） |
 | Design | 既存のAction・Service・Policyの責務分離に沿った修正 / chunkByIdによるバッチの取りこぼし防止 / OAuth認証とカレンダー操作のService分離 |
 | Testing | PHPUnitによるFeature・Unitテスト / 不具合の回帰テスト / 120件のデータでチャンク境界をまたぐ処理を検証 / 外部APIをモック化した連携・異常系の検証 |
 | Stack | Laravel 10 / PHP / Blade / Tailwind CSS / JavaScript / MySQL / Docker・Laravel Sail / Google Calendar API |
@@ -106,14 +107,22 @@ Google Books APIを使ったISBN検索で書籍登録を支援し、読書計画
 
 
 <details open>
-<summary><b>Tools & AI</b></summary>
+<summary><b>Tools</b></summary>
 <br />
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+</p>
+</details>
+
+<details open>
+<summary><b>AI</b></summary>
+<br />
+<p>
   <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 </details>
 
