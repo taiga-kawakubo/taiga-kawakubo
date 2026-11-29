@@ -55,6 +55,15 @@ goal: "基礎を固め、実務で価値を出せるエンジニアになる"
 | Testing | PHPUnitによるFeature・Unitテスト / 不具合の回帰テスト / 120件のデータでチャンク境界をまたぐ処理を検証 / 外部APIをモック化した連携・異常系の検証 |
 | Stack | Laravel 10 / PHP / Blade / Tailwind CSS / JavaScript / MySQL / Docker・Laravel Sail / Google Calendar API / Google Gemini API / Stripe |
 
+<table>
+  <tr>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/80380067-6fb2-407b-bb78-e3a0bfcee15f"><img src="https://github.com/user-attachments/assets/80380067-6fb2-407b-bb78-e3a0bfcee15f" alt="Certify LMS LMSダッシュボード" width="100%" /></a><br />LMSダッシュボード</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/c84ef541-ef48-4669-b549-a18bf4665893"><img src="https://github.com/user-attachments/assets/c84ef541-ef48-4669-b549-a18bf4665893" alt="Certify LMS 教材・演習" width="100%" /></a><br />教材・演習</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/258de7d5-a97b-4a4a-ab3f-3208e01f1e45"><img src="https://github.com/user-attachments/assets/258de7d5-a97b-4a4a-ab3f-3208e01f1e45" alt="Certify LMS 面談予約" width="100%" /></a><br />面談予約</td>
+    <td width="25%" align="center"><a href="https://github.com/user-attachments/assets/5e27038b-40e4-46c7-ae8b-0d0fc0ae22b3"><img src="https://github.com/user-attachments/assets/5e27038b-40e4-46c7-ae8b-0d0fc0ae22b3" alt="Certify LMS 資格カタログ" width="100%" /></a><br />資格カタログ</td>
+  </tr>
+</table>
+
 ### BookShelf
 
 読みたい本の発見から、感想の共有、読書計画の管理・振り返りまでを支援するWebアプリケーションです。<br />
